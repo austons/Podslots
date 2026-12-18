@@ -1,0 +1,7 @@
+<resources>
+    <!-- Compose hosts its own Material 3 theme; the manifest theme only needs to be a light,
+         no-action-bar base. -->
+    <style name="Theme.Podslots" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
